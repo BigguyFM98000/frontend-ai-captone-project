@@ -1,0 +1,17 @@
+---
+description: Vite + React (JS) + Tailwind scaffolding standards
+alwaysApply: true
+---
+
+- Always use Vite for new React projects
+- Do not use Create React App, Next.js, or other scaffolders unless explicitly requested
+- Use JavaScript only: `npm create vite@latest <project-name> -- --template react`
+- Use `.jsx` for all components and logic files
+- Use Tailwind CSS for all styling
+- After scaffolding: `cd <project-name>`, `npm install`
+- Install Tailwind: `npm install tailwindcss @tailwindcss/vite`
+- Add Tailwind to `vite.config.js`: `import tailwindcss from '@tailwindcss/vite'` and include `tailwindcss()` in plugins
+- Add `@import "tailwindcss";` to `src/index.css`
+- Then run `npm run dev`
+- Use `npm create vite@latest`, not `npm init vite`
+- Do not re-scaffold existing repos
