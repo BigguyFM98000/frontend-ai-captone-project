@@ -22,3 +22,8 @@ Three projects rules that I learned
 - Prefer explicit validation schemas for forms instead of ad-hoc manual checks when the form has multiple dependent fields.
 - Add accessible labels and associations for all form inputs so the UI remains usable with assistive technology.
 - Create automated tests for critical user flows, especially form validation and success states, before considering the feature complete.
+
+---
+One AI mistake that I caught
+---
+- AI uses the bare minimum technologies to accomplish a task unless expliocitly stated in the prompt.
