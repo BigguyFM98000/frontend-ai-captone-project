@@ -15,3 +15,10 @@ alwaysApply: true
 - Then run `npm run dev`
 - Use `npm create vite@latest`, not `npm init vite`
 - Do not re-scaffold existing repos
+
+---
+Three projects rules that I learned
+---
+- Prefer explicit validation schemas for forms instead of ad-hoc manual checks when the form has multiple dependent fields.
+- Add accessible labels and associations for all form inputs so the UI remains usable with assistive technology.
+- Create automated tests for critical user flows, especially form validation and success states, before considering the feature complete.

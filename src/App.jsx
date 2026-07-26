@@ -1,7 +1,7 @@
-import SettingsPage from './pages/settings';
+import SpecificPromptPage from './pages/specificPrompt';
 
 function App() {
-  return <SettingsPage />;
+  return <SpecificPromptPage />;
 }
 
 export default App;
